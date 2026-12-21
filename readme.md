@@ -1,11 +1,14 @@
 
+<img width="867" height="572" alt="Screenshot 2026-12-20 194140" src="https://github.com/user-attachments/assets/3dd27d7f-b725-4a11-9ff1-8b991eeda484" />
 
-
-assets
+## main
+hi i had created the kingdome of c++ where you can play my mini games and and can lern c++( comming soon )  with fun an all use some assistance also while
+give your feedback to shubhg9401@gmail.com
+## assets
 there are two type of assets in the game , pic  , background voice; taken background voice from https://www.myinstants.com/ pic taken from  web search from a random 
 webaite
 
-How to Run Locally
+  ## How to Run Locally
 Clone this repository:
 
 git clone https://github.com/shubhG-9401/c-game-.git
@@ -15,9 +18,10 @@ cd c-game
 Open the project in VS Code and run the main HTML file using the Live Server extension.
 
 No complicated installation. No database.
-Technologies Used
+## Technologies Used
 HTML
 CSS
+c++
 JavaScript
 Local Storage
 Vercel and get smone ai to hele me also Most of the JavaScript and some CSS are inside the HTML files because I'm a Beluga and too lazy to create separate files.
