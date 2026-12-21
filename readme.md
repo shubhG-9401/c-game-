@@ -1,5 +1,6 @@
 
 <img width="867" height="572" alt="Screenshot 2026-12-20 194140" src="https://github.com/user-attachments/assets/3dd27d7f-b725-4a11-9ff1-8b991eeda484" />
+<img width="1917" height="996" alt="Screenshot 2026-12-21 205635" src="https://github.com/user-attachments/assets/b3c5b270-1b85-4740-9975-dc7acae67fec" />
 
 ## main
 hi i had created the kingdome of c++ where you can play my mini games and and can lern c++( comming soon )  with fun an all    and  i cant run a cpp fine on browser so i added two likn one domlode from the github and another play online on a online compiler 
