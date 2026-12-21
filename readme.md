@@ -2,7 +2,7 @@
 <img width="867" height="572" alt="Screenshot 2026-12-20 194140" src="https://github.com/user-attachments/assets/3dd27d7f-b725-4a11-9ff1-8b991eeda484" />
 
 ## main
-hi i had created the kingdome of c++ where you can play my mini games and and can lern c++( comming soon )  with fun an all use some assistance also while
+hi i had created the kingdome of c++ where you can play my mini games and and can lern c++( comming soon )  with fun an all    and  i cant run a cpp fine on browser so i added two likn one domlode from the github and another play online on a online compiler 
 give your feedback to shubhg9401@gmail.com
 ## assets
 there are two type of assets in the game , pic  , background voice; taken background voice from https://www.myinstants.com/ pic taken from  web search from a random 
@@ -26,3 +26,4 @@ JavaScript
 Local Storage
 Vercel and get smone ai to hele me also Most of the JavaScript and some CSS are inside the HTML files because I'm a Beluga and too lazy to create separate files.
 shubhg9401/silly beluga had made this
+USed ai for some hepl and code
