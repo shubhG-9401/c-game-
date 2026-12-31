@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Road Map</title>
+    <style >
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+      body {
+        background-color: #f0f0f0;
+        margin: 0;
+        padding: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-family: 'Fredoka', sans-serif;
+        background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1470&q=80');
+        border: 10px solid black;
+    }
+
+    h1 {
+        max-width: 800px;
+        margin: 0 0 20px;
+        color: #ffca5f;
+        font-size: clamp(2.2rem, 6vw, 4.5rem);
+        line-height: 1.1;
+        text-shadow: 4px 4px 0 #9b4565;
+    }
+    a {
+        display: inline-block;
+        width: min(100%, 340px);
+        margin: 8px 0;
+        padding: 15px 22px;
+        border: 3px solid #171421;
+        border-radius: 14px;
+        background: #ffca5f;
+        color: #171421;
+        font-size: 1.1rem;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 5px 5px 0 #9b4565;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    a:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 7px 7px 0 #9b4565;
+    }
+    </style>
+    
+</head>
+<body>
+
+    <div id="a">
+        <h1>Beginner Road Map</h1>
+        <h4>Enter your password to unlock the content:</h4>
+        <h4>You can get the password by playing the CPP game.</h4>
+
+        <input type="password" id="passwordInput" placeholder="Enter password">
+        <input type="button" value="Submit" onclick="chl()">
+    </div>
+
+    <div id="hiddenContent" style="display: none;">
+        <h1>Welcome to the C++ Roadmap</h1>
+        <p>Content unlocked successfully!</p>
+        <p>here you can only get acess for the lerning part not for practice questions </p>
+        <a href="https://cses.fi/book/book.pdf" target="_blank">free book resource zero to advanced </a>
+        <a href="https://www.geeksforgeeks.org/c-plus-plus/" target="_blank">geeks for geeks c++ resource</a>
+        <a href="https://www.learncpp.com/" target="_blank">learncpp.com</a>
+        <a href="https://www.youtube.com/@TheChernoProject" target="_blank">the cherno youtube channel</a>
+        <a href="https://www.youtube.com/@ProgrammingKnowledge" target="_blank">programming knowledge youtube channel</a>
+        <a href="https://www.youtube.com/@freecodecamp" target="_blank">freecodecamp youtube channel</a>
+        <a href="https://www.youtube.com/@CodeBeauty" target="_blank">code beauty youtube channel</a>
+        <a href="https://www.youtube.com/@CodeWithHarry" target="_blank">   code with harry youtube channel</a>
+        <a href="https://www.youtube.com/@ProgrammingKnowledge" target="_blank">programming knowledge youtube channel</a>
+        <a href="https://www.youtube.com/@CodeBeauty" target="_blank">code beauty youtube channel</a>
+        <a  herf ="https://www.iarcs.org.in/inoi/online-study-material/index.php"> iarcs online study material </a>
+        
+    
+        <p>now tou are prompted to the intermidiade level </p>
+        <p> next level code ""pablo""</p>
+        <input type="button" value="Go to Intermediate Level" onclick="window.location.href='intermidiate.html'">
+
+</div>
+    <script>
+        function chl(){
+            let password = document.getElementById("passwordInput").value;
+            if(password === "beluga"){
+                document.getElementById("hiddenContent").style.display = "block";
+                document.getElementById("a").style.display = "none";
+            }
+            else{
+                alert("Access denied! Please try again.");
+            }
+        }
+
+    </script>
+
+</body>
+</html>

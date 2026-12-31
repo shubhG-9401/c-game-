@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>intermidiate road map</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+      body {
+        background-color: #f0f0f0;
+        margin: 0;
+        padding: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-family: 'Fredoka', sans-serif;
+        background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1470&q=80');
+        border: 10px solid black;
+    }
+
+    h1 {
+        max-width: 800px;
+        margin: 0 0 20px;
+        color: #ffca5f;
+        font-size: clamp(2.2rem, 6vw, 4.5rem);
+        line-height: 1.1;
+        text-shadow: 4px 4px 0 #9b4565;
+    }
+    a {
+        display: inline-block;
+        width: min(100%, 340px);
+        margin: 8px 0;
+        padding: 15px 22px;
+        border: 3px solid #171421;
+        border-radius: 14px;
+        background: #ffca5f;
+        color: #171421;
+        font-size: 1.1rem;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 5px 5px 0 #9b4565;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+    a:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 7px 7px 0 #9b4565;
+    }
+</style>
+</head>
+<body>
+    <div id="a">
+    <h1> intermediate road map</h1>
+    <p>  enter yoour password to unlock the road map content: </p>
+    <input type="password" id="pass" placeholder="henter password">enter password</input>
+    <input type="button" value="submit" onclick="chpass()">
+</div>
+    <div id="hidden" style="display: none;">
+    <h1> welcome to the intermediate road map</h1>
+    <h4> here you can practice the concepts you have learned: and staring on your competitive programming journey.</h4>
+    <h4>here are the resources for you to practice and learn more about c++</h4>
+    <a href="https://codeforces.com/" target="_blank">codeforces</a>
+    <a href="https://www.codechef.com/" target="_blank">codechef</a>
+    <a href="https://atcoder.jp/contests/abc390/tasks/abc390_a" target="_blank">12435</a>
+       <a href="https://atcoder.jp/contests/abc389/tasks/abc389_a" target="_blank">9*9</a>
+       <a href="https://atcoder.jp/contests/abc388/tasks/abc388_a" target="_blank">?UPC</a>
+    <p> and  many more   i  had made a cvs with 100 problems of it full of resources domlode it and  use use to practice</p>
+ <a href="https://1drv.ms/x/c/2a42b969ba29cc87/IQB_9Z1JhwX3Tpzjyx-HFSrEATRkoglsrAgr0JPANSxofNk?e=UHBZgO" target="_blank">download the cvs file</a>
+ <p> do ony practice problems </p>
+<a href="https://www.codechef.com/practice/zco-inoi-problems" target="_blank">ZCO/INOI  Problems</a>
+    <p> now you are promoted to the hacker level</p>
+    <p > next level code is "hacker"</p>
+    <input type="button" value="Go to Hacker Level" onclick="window.location.href='hacker.html'">
+    </div>
+    <script>
+        function chpass(){
+           let passs = document.getElementById("pass").value;
+           if(passs == "pablo"){
+            document.getElementById("hidden").style.display = "block";
+                  document.getElementById("a").style.display = "none";
+
+           }
+           else{
+            alert(" hmmm wrong password! play the game first to get the password");
+           }
+        }
+    </script>
+</body>
+</html>
